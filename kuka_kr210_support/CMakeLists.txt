@@ -10,6 +10,7 @@ if (CATKIN_ENABLE_TESTING)
   roslaunch_add_file_check(test/roslaunch_test_kr210_l150.xml)
   roslaunch_add_file_check(test/roslaunch_test_kr210_r3100-2.xml)
   roslaunch_add_file_check(test/roslaunch_test_kr210_r2700-prime.xml)
+  roslaunch_add_file_check(test/roslaunch_test_kr210_r2700-extra.xml)
   roslaunch_add_file_check(test/roslaunch_test_kr210_r2700-2.xml)
 endif()
 
